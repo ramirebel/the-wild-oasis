@@ -1,5 +1,7 @@
 # The Wild Oasis
 
+**Live demo:** https://the-wild-oasis-rami.netlify.app
+
 An internal hotel management dashboard built with React and Supabase.
 
 ## Features
